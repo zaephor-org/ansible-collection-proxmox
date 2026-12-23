@@ -1,3 +1,0 @@
----
-minor_changes:
-  - Initialize the ``zaephor.proxmox`` collection skeleton with lint, test, and CI gates.
